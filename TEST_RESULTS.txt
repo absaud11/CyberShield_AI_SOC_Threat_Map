@@ -1,0 +1,6 @@
+CyberShield AI SOC Threat Map — local offline tests
+Command: python -m pytest -q
+.......s............                                                     [100%]
+19 passed, 1 skipped in 3.18s
+
+The three added map tests passed. Scripted model responses and artificial STIX fixtures only. LangGraph runtime test skipped (not installed locally). Notebook Python cells parsed and backend cells/dependencies unchanged. No live Groq, Tavily, MITRE download, embedding or deployed browser verification performed for this revision.

@@ -1,0 +1,11 @@
+flowchart TD
+ Q[Question or follow-up] --> G{Guardrails}
+ G -->|Rejected| X[Reject and log]
+ G -->|Accepted| T[Triage Agent]
+ T --> I[Investigation Agent]
+ R[(Official MITRE semantic RAG)] --> I
+ W[Optional Tavily web search] --> I
+ I --> V[Reviewer and Report Agent]
+ V -->|One targeted retry| I
+ V -->|Finish| S[Reviewed summary and technical tabs]
+ S -->|Analyst adds context| Q
